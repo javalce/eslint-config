@@ -13,6 +13,8 @@ export function stylistic({ overrides }: OptionsStylistic = {}): Config[] {
     {
       name: 'stylistic/rules',
       rules: {
+        '@stylistic/generator-star-spacing': ['error', { after: true, before: false }],
+        '@stylistic/yield-star-spacing': ['error', { after: true, before: false }],
         /**
          * Disallow the omission of parentheses when invoking a constructor with
          * no arguments.
