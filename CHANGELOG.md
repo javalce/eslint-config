@@ -1,5 +1,15 @@
 # Changelog
 
+# [0.29.0](https://github.com/javalce/eslint-config/compare/v0.28.2...v0.29.0) (2026-12-20)
+
+### Bug Fixes
+
+- add rules for jsx shorthand boolean and fragment ([c9b833d](https://github.com/javalce/eslint-config/commit/c9b833d19d46c4ceb17ce50026386e5a7724c4ef))
+
+### Features
+
+- add generator-star-spacing and yield-star-spacing rules ([2ad5688](https://github.com/javalce/eslint-config/commit/2ad568864810f59223b8ed053b8421006f0c20c4))
+
 ## [0.28.2](https://github.com/javalce/eslint-config/compare/v0.28.1...v0.28.2) (2026-11-11)
 
 ### Bug Fixes
