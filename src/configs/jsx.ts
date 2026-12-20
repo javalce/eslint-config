@@ -24,6 +24,8 @@ export async function jsx({ a11y }: OptionsJSX = {}): Promise<Config[]> {
         '@stylistic/jsx-curly-brace-presence': ['warn', { props: 'never', children: 'never' }],
         '@stylistic/jsx-pascal-case': ['error', { allowAllCaps: false }],
         '@stylistic/jsx-self-closing-comp': ['warn', { component: true, html: true }],
+        '@stylistic/jsx-shorthand-boolean': 'warn',
+        '@stylistic/jsx-shorthand-fragment': 'warn',
         'perfectionist/sort-jsx-props': [
           'warn',
           {
